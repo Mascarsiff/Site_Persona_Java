@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Combat</title>
+</head>
+<body id="acc" class="acc">
+    <button class="btn-burger" onclick="ouvrirMenu()">Menu</button>
+
+    <div id="menuBurger" class="menu-burger">
+    <a href="index.html">Accueil</a>
+    <a href="P5.html">Persona 5</a>
+    <a href="P4.html">Persona 4</a>
+    <a href="P3.html">Persona 3</a>
+    <a href="combat.html">Zone de Combat</a>
+    <button class="btnsombre" onclick=sombre()>Switch de Mode</button>
+    </div>
+    <h1 class="h1acc">Zone de Combat</h1>
+    <button onclick="combat()" id="btn-combat" class="combat">Commencer le combat</button>
+
+   <div id="arene" class="arene">
+        <!-- Côté gauche : Teddie -->
+        <div class="zone-perso">
+            <div id="bloc1" class="bloc-stats">
+                <p id="nom1">Teddie</p>
+                <p id="pv1">30 PV</p>
+                <p id="atk1">Attaque : 5 / 7 / 9</p>
+                <p id="pre1">Précision : 40%</p>
+            </div>
+            <img id="perso1" src="images/teddie.png" alt="Teddie" class="img-combattant">
+        </div>
+
+        <!-- Côté droit : Morgana -->
+        <div class="zone-perso">
+            <img id="perso2" src="images/morgana.png" alt="Morgana" class="img-combattant">
+            <div id="bloc2" class="bloc-stats">
+                <p id="nom2">Morgana</p>
+                <p id="pv2">30 PV</p>
+                <p id="atk2">Attaque : 3 / 5 / 7</p>
+                <p id="pre2">Précision : 60%</p>
+            </div>
+        </div>
+    </div>
+    <p id="log-combat">Clique sur "Commencer le combat" !</p>
+
+    <script src="main.js"></script> 
+</body>
+</html>
